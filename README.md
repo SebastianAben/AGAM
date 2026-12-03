@@ -61,7 +61,7 @@ Kelompok 03 / Warung
 | --- | --- | --- |
 | Sebastian Albern Nugroho | 18223074 | Project Manager / Scrum Master |
 | Naura Ayurachmani | 18223061 | UI/UX & Content Lead |
-| Noeriza Aqila Wibawa | 18223095 | UI/UX & Content Lead |
+| Noeriza Aqila Wibawa | 18223095 | Backend Developer, Content |
 | Aliya Harta Ary Utama | 18223081 | Mobile / Frontend Developer |
 | I Nyoman Rai Dharma | 18223083 | Backend Developer, QA, Content |
 
